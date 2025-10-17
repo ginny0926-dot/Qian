@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>錢瑩龍 律師｜個人簡介</title>
+  <meta name="description" content="錢瑩龍律師—學歷、證照、著作、經歷、現職與聯絡方式。專業、誠信、有效率。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;600;700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    /* ===== Sweet & Cute Pink-Gold Theme ===== */
+    :root{
+      --bg:#FFF6F9;            /* 奶粉淡粉背景 */
+      --bg-soft:#FFEFF5;       /* 更淡的粉，用於漸層過渡 */
+      --card:#FFFFFF;          /* 卡片純白 */
+      --text:#5B474A;          /* 主要字：柔棕灰，對比足夠 */
+      --muted:#9C8A90;         /* 次要字：粉灰 */
+      --accent:#F2A7C3;        /* 甜粉主色 */
+      --accent-2:#E7C79E;      /* 柔金副色（點綴） */
+      --line:rgba(244, 182, 205, 0.35); /* 粉色系邊框 */
+      --radius:18px;
+      --maxw:1080px;
+      --shadow:0 8px 26px rgba(242,167,195,.18);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0; color:var(--text);
+      background:linear-gradient(180deg, var(--bg), var(--bg-soft) 40%, var(--bg) 100%);
+      font-family:"Noto Sans TC", "Quicksand", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang TC", "Microsoft JhengHei", sans-serif;
+      line-height:1.75;
+      -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+    }
+    a{color:var(--accent); text-decoration:none}
+    a:hover{opacity:.9; text-decoration:underline}
+    /* Header */
+    .nav{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter:blur(10px);
+      background:rgba(255,246,249,0.85);
+      border-bottom:1px solid var(--line);
+    }
+    .nav-inner{max-width:var(--maxw); margin:auto; display:flex; align-items:center; gap:18px; padding:12px 20px}
+    .brand{font-family:"Quicksand", "Noto Sans TC", sans-serif; letter-spacing:.5px; font-weight:700; font-size:20px; color:#7B5B60}
+    .spacer{flex:1}
+    .nav a.btn{
+      display:inline-block; padding:10px 16px; border:1px solid var(--accent); border-radius:999px;
+      color:#7B5B60; background:linear-gradient(180deg, #FFE0EA, #FFD6E5); box-shadow:0 2px 10px rgba(242,167,195,.25);
+    }
+    .menu{display:flex; gap:14px; flex-wrap:wrap}
+    .menu a{color:var(--muted)}
+    .menu a:hover{color:var(--text)}
+    /* Cute separators */
+    .ribbon{
+      width:100%; height:8px; background:
+        repeating-linear-gradient(90deg,
+          rgba(231,199,158,.6) 0 10px, rgba(242,167,195,.6) 10px 20px, rgba(231,199,158,.6) 20px 30px, rgba(255,255,255,0) 30px 32px);
+      opacity:.35; border-radius:999px;
+    }
+    /* Hero */
+    .hero{
+      max-width:var(--maxw); margin:22px auto 10px; padding:22px 20px; display:grid; gap:22px;
+      grid-template-columns: 120px 1fr; align-items:center;
+    }
+    .avatar{
+      width:120px; height:120px; border-radius:50%;
+      background:#FFE6EE url('avatar.jpg') center/cover no-repeat;
+      border:2px solid #FFE3ED; box-shadow:var(--shadow); position:relative;
+    }
+    .avatar:after{
+      content:""; position:absolute; right:-6px; bottom:-6px; width:28px; height:28px; border-radius:50%;
+      background:radial-gradient(circle at 30% 30%, #FFD8E6, #F2A7C3);
+      border:1px solid #FFDDE9;
+      box-shadow:0 4px 12px rgba(242,167,195,.4);
+    }
+    .title{font-size:36px; line-height:1.25; margin:0 0 6px; font-weight:700; letter-spacing:.5px}
+    .subtitle{color:var(--muted); margin:0}
+    .cta{margin-top:14px; display:flex; gap:12px; flex-wrap:wrap}
+    .btn-primary{
+      background:linear-gradient(180deg, #FFD6E5, #F7B7CE);
+      color:#6B4C52; border:1px solid #F2A7C3; padding:10px 18px; border-radius:14px; cursor:pointer;
+      box-shadow:0 6px 14px rgba(242,167,195,.28); transition:transform .08s ease;
+    }
+    .btn-primary:hover{transform:translateY(-1px)}
+    .btn-outline{
+      padding:10px 18px; border-radius:14px; border:1px solid var(--accent); background:transparent; color:#6B4C52; cursor:pointer
+    }
+    /* Sections */
+    section{max-width:var(--maxw); margin:14px auto; padding:0 20px}
+    .grid{display:grid; gap:16px}
+    .two{grid-template-columns:1fr 1fr}
+    @media (max-width:900px){ .two{grid-template-columns:1fr} .hero{grid-template-columns:1fr} .avatar{justify-self:start} }
+    .card{
+      background:var(--card); border:1px solid var(--line);
+      border-radius:var(--radius); padding:24px; box-shadow:var(--shadow);
+      position:relative; overflow:hidden;
+    }
+    .card:before{
+      content:""; position:absolute; inset:auto -20% -20% auto; width:180px; height:180px; transform:rotate(25deg);
+      background:radial-gradient(closest-side, rgba(242,167,195,.18), transparent 70%);
+      border-radius:40%;
+    }
+    h2{
+      margin:6px 0 12px; font-size:22px; letter-spacing:.5px; color:#7B5B60; position:relative;
+    }
+    h2 .underline{
+      display:block; width:84px; height:6px; margin-top:6px;
+      background:linear-gradient(90deg, var(--accent), var(--accent-2));
+      border-radius:999px; opacity:.6;
+    }
+    ul{margin:8px 0 0 18px; padding:0}
+    li{margin:6px 0}
+    .kv{display:grid; gap:10px}
+    .kv div{display:flex; align-items:flex-start; gap:10px; color:var(--muted)}
+    .kv svg{flex:0 0 20px; margin-top:2px}
+    /* Footer */
+    footer{max-width:var(--maxw); margin:24px auto 60px; padding:0 20px; color:var(--muted); display:flex; justify-content:space-between; align-items:center}
+    .brand-mini{opacity:.8}
+    .to-top{position:fixed; right:18px; bottom:18px; border-radius:999px; width:44px; height:44px; display:grid; place-items:center; border:1px solid var(--line); background:linear-gradient(180deg,#FFF2F6,#FFE7EF); backdrop-filter:blur(6px); color:#7B5B60; box-shadow:0 6px 12px rgba(242,167,195,.2)}
+    /* Print */
+    @media print{
+      .nav, .to-top, .cta, .ribbon{display:none!important}
+      body{background:#fff; color:#111}
+      section, .hero, footer{max-width:100%; margin:0; padding:0}
+      .card{box-shadow:none; border:1px solid #ddd}
+      .title{font-size:28px}
+      a{color:#000; text-decoration:underline}
+    }
+  </style>
+</head>
+<body>
+  <header class="nav" aria-label="主選單">
+    <div class="nav-inner">
+      <div class="brand">Qian, Attorney‑at‑Law</div>
+      <nav class="menu">
+        <a href="#about">關於</a>
+        <a href="#edu">學歷</a>
+        <a href="#cert">證照</a>
+        <a href="#pub">著作</a>
+        <a href="#exp">經歷</a>
+        <a href="#now">現職</a>
+        <a href="#contact">聯絡</a>
+      </nav>
+      <div class="spacer"></div>
+      <a class="btn" href="#contact" aria-label="前往聯絡方式">預約諮詢</a>
+    </div>
+  </header>
+
+  <div class="ribbon" aria-hidden="true"></div>
+
+  <section class="hero">
+    <div class="avatar" role="img" aria-label="律師個人照片"></div>
+    <div>
+      <h1 class="title">錢瑩龍 律師</h1>
+      <p class="subtitle">專長｜都市更新、公司治理、證券交易法、家庭與兒少權益</p>
+      <div class="cta">
+        <a class="btn-primary" href="#contact">立即聯絡</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="card">
+      <h2>👑關於律師<span class="underline"></span></h2>
+      <p>秉持專業、誠信與效率，提供以客戶需求為核心的法律服務；重視溝通的溫度與信任，讓諮詢過程更安心、友善。</p>
+    </div>
+  </section>
+
+  <section id="edu" class="grid two">
+    <div class="card">
+      <h2>👑學歷<span class="underline"></span></h2>
+      <ul>
+        <li>國立政治大學法學院法律學碩士</li>
+        <li>國立政治大學地政所在職專班</li>
+      </ul>
+    </div>
+    <div id="cert" class="card">
+      <h2>👑證照與資格<span class="underline"></span></h2>
+      <ul>
+        <li>律師高考及格</li>
+        <li>新北市政府都市更新推動師（編號：1120384）</li>
+        <li>社團法人臺灣兒少權益暨身心健康促進協會—兒少律師</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="pub" class="grid">
+    <div class="card">
+      <h2>👑著作<span class="underline"></span></h2>
+      <ul>
+        <li><strong>《證券交易法撤銷權之研究》</strong>（政大法學院碩士論文，2018）</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="exp" class="grid two">
+    <div class="card">
+      <h2>👑經歷<span class="underline"></span></h2>
+      <ul>
+        <li>元禾法律事務所｜實習律師、律師</li>
+        <li>中正婦女暨家庭服務中心｜法律諮詢律師</li>
+        <li>新北市政府都更推動師培訓課程｜講師</li>
+      </ul>
+    </div>
+    <div id="now" class="card">
+      <h2>👑現職<span class="underline"></span></h2>
+      <ul>
+        <li>桀彬國際法律事務所｜合署律師</li>
+        <li>吉晟生技股份有限公司（7762）｜獨立董事</li>
+        <li>國立政治大學地政學系碩專班校友會｜第二屆理事</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="grid">
+    <div class="card">
+      <h2>👑聯絡方式<span class="underline"></span></h2>
+      <div class="kv">
+        <div>
+          <!-- map-pin -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-5.686 7-11a7 7 0 1 0-14 0c0 5.314 7 11 7 11z" stroke="currentColor" stroke-width="1.4"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.4"/></svg>
+          <span>臺北市松山區南京東路四段51-2號5樓</span>
+        </div>
+        <div>
+          <!-- phone -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.92v2a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.1 5.18 2 2 0 0 1 4.11 3h2a2 2 0 0 1 2 1.72c.12.89.33 1.76.63 2.6a2 2 0 0 1-.45 2.11L7.09 10.9a16 16 0 0 0 6 6l1.47-1.2a2 2 0 0 1 2.11-.45c.84.3 1.71.51 2.6.63A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="1.4"/></svg>
+          <span><a href="tel:+886227169117">(02) 2716-9117</a>　｜　傳真：(02) 2716-9771</span>
+        </div>
+        <div>
+          <!-- mail -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z" stroke="currentColor" stroke-width="1.4"/><path d="m22 8-10 6L2 8" stroke="currentColor" stroke-width="1.4"/></svg>
+          <span><a href="mailto:jiebinlung@gmail.com">jiebinlung@gmail.com</a></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="brand-mini">© <span id="yr"></span> 錢瑩龍律師</div>
+    <div><a href="#top">網站導覽</a></div>
+  </footer>
+
+  <a class="to-top" href="#top" aria-label="回到頁首">↑</a>
+
+  <script>
+    // 動態年份
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
